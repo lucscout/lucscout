@@ -10,7 +10,7 @@ besides work, I'm also making some games as personal projects that I want to rel
 
 <a href="https://lucascoutinho.dev/gh"><img src="https://img.shields.io/badge/-Site-e5dad4?style=for-the-badge&logo=Google%20Chrome&logoColor=black&link=https://lucascoutinho.dev/gh"></a>
 <a href="https://www.linkedin.com/in/lucasctnh/"><img src="https://img.shields.io/badge/-LinkedIn-f5ead9?style=for-the-badge&logo=Linkedin&logoColor=black&link=https://www.linkedin.com/in/lucasctnh/"></a>
-<a href="mailto:lucasctnh@hotmail.com"><img src="https://img.shields.io/badge/-Mail-f5e1c0?style=for-the-badge&logo=Gmail&logoColor=black&link=mailto:lucasctnh@hotmail.com"></a>
+<a href="mailto:contact@lucascoutinho.dev"><img src="https://img.shields.io/badge/-Mail-f5e1c0?style=for-the-badge&logo=Gmail&logoColor=black&link=mailto:contact@lucascoutinho.dev"></a>
 <a href="https://lucscout.itch.io/"><img src="https://img.shields.io/badge/-Itch.io-d2b59f?style=for-the-badge&logo=itch.io&logoColor=black&link=https://lucscout.itch.io/"></a>
 
 <!-- <h3>⚡️ currently:</h3> -->
