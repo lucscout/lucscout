@@ -23,7 +23,7 @@ besides work, I'm also making some games as personal projects that I want to rel
 <br>
 <div align="center">
   
-  | <img align="center" src="https://github-stats-extended.vercel.app/api?username=lucscout&show_icons=true&include_all_commits=true&theme=moltack&hide_border=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=github" alt="lucscout's github stats" /> | <img align="center" src="https://github-stats-extended.vercel.app/api/wakatime?username=lucasctnh&range=last_year&layout=compact&theme=moltack&custom_title=lucas%20coutinho%27s%20yearly%20WakaTime%20Stats" alt="lucscout's yearly wakatime stats" /> |
+  | <img align="center" width="495" height="320" src="https://github-stats-extended.vercel.app/api?username=lucscout&show_icons=true&include_all_commits=true&theme=moltack&hide_border=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=github&card_width=495" alt="lucscout's github stats" /> | <img align="center" width="495" height="320" src="https://github-stats-extended.vercel.app/api/wakatime?username=lucasctnh&range=last_year&layout=compact&theme=moltack&hide_border=true&langs_count=18&custom_title=lucas%20coutinho%27s%20yearly%20WakaTime%20Stats" alt="lucscout's yearly wakatime stats" /> |
   | ------------- | ------------- |
   
 </div>
